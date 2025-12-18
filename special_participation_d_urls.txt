@@ -1,0 +1,16 @@
+https://edstem.org/us/courses/84647/discussion/7265176 | Special Participation D HW 3 thread Joseph Berry #241
+https://edstem.org/us/courses/84647/discussion/7267863 | Special Participation D second submission HW4 Joseph Berry #247
+https://edstem.org/us/courses/84647/discussion/7387144 | Special Participation D: Comparative Study of Muon & µP (and other optimizers) for GNN Training on Zachary’s Karate Club #385
+https://edstem.org/us/courses/84647/discussion/7389679 | Special Participation D: MuP in Hw7 #395
+https://edstem.org/us/courses/84647/discussion/7409159 | Special Participation D: HW 4 Lion vs AdamW on CNN transfer learning and Newton-Schulz coefficients #471
+https://edstem.org/us/courses/84647/discussion/7410990 | Special participation D : addind manifold MuOn to HW06 #487
+https://edstem.org/us/courses/84647/discussion/7411740 | Special Participation D: HW7 RNN task using AdamW vs. SOAP #492
+https://edstem.org/us/courses/84647/discussion/7412717 | Special Participation D: HW6 Exploration of the Polar Express (Muon Variant) & Lion Optimizers #503
+https://edstem.org/us/courses/84647/discussion/7416258 | Special participation D : Adding Lion to HW06 #515
+https://edstem.org/us/courses/84647/discussion/7428884 | Special Participation D: Lion Optimizer on HW 12 #669
+https://edstem.org/us/courses/84647/discussion/7428945 | Special Participation D: Learning Rate with Batch Size Scaling on HW 12 #670
+https://edstem.org/us/courses/84647/discussion/7429801 | Special Participation D: Lion and Muon in Homework 11 #690
+https://edstem.org/us/courses/84647/discussion/7430849 | Special Participation D: Exploring Different Learning Rates and Batch Sizes on Homework 5 #708
+https://edstem.org/us/courses/84647/discussion/7430922 | Special Participation D: Experiment and Hyperparameter Sweep on SOAP and Lion Optimizers in HW 6 #709
+https://edstem.org/us/courses/84647/discussion/7451372 | Special Participation D: Lion and SOAP in HW3 #859
+https://edstem.org/us/courses/84647/discussion/7451971 | Special Participation D: Shampoo + Adafactor for HW12 #890

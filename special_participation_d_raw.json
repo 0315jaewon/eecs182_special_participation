@@ -1,0 +1,266 @@
+[
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7265176",
+    "title": "Special Participation D HW 3 thread Joseph Berry #241",
+    "raw_text": "Special Participation D HW 3 thread Joseph Berry #241 J Joe Berry Last month in Curiosity STAR WATCH 72 7 7 2 2 VIEWS I edited HW 3 Solutions to include the Muon variants AdaMuon and LiMuon and to display how changing learning rates and batch sizes effect the RMS norms. The new code and questions-solutions are at the bottom of the file Si, Chongjie, et al. \"AdaMuon: Adaptive Muon Optimizer.\" arXiv, 18 Aug. 2025, https://doi.org/10.48550/arXiv.2507.11005. Jordan, Keller, et al. \"Muon: An Optimizer for Hidden Layers in Neural Networks.\" Keller Jordan Blog, 8 Dec. 2024, kellerjordan.github.io/posts/muon/. q_mup_coding_sol-EDITED_LR_BATCH+Muon_Vars.ipynb Huang, Feihu, et al. \"LiMuon: Light and Fast Muon Optimizer for Large Models.\" arXiv, 19 Sept. 2025, https://doi.org/10.48550/arXiv.2509.14562. Bernstein, Jeremy, and Laker Newhouse. \"Old Optimizer, New Norm: An Anthology.\" arXiv, 6 Dec. 2024, https://doi.org/10.48550/arXiv.2409.20325.",
+    "links": [
+      {
+        "label": "https://doi.org/10.48550/arXiv.2507.11005",
+        "url": "https://doi.org/10.48550/arXiv.2507.11005"
+      },
+      {
+        "label": "kellerjordan.github.io/posts/muon/",
+        "url": "http://kellerjordan.github.io/posts/muon/"
+      },
+      {
+        "label": "q_mup_coding_sol-EDITED_LR_BATCH+Muon_Vars.ipynb",
+        "url": "https://static.us.edusercontent.com/files/SezlsDhMogkxgbEaqAmtw0JF"
+      },
+      {
+        "label": "https://doi.org/10.48550/arXiv.2509.14562",
+        "url": "https://doi.org/10.48550/arXiv.2509.14562"
+      },
+      {
+        "label": "https://doi.org/10.48550/arXiv.2409.20325",
+        "url": "https://doi.org/10.48550/arXiv.2409.20325"
+      }
+    ]
+  },
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7267863",
+    "title": "Special Participation D second submission HW4 Joseph Berry #247",
+    "raw_text": "Special Participation D second submission HW4 Joseph Berry #247 J Joe Berry Last month in Curiosity STAR WATCH 65 6 6 5 5 VIEWS I edited HW4 to include a section about AdaMuon and how changing batch size and learning rate may effect performance of MLP vs CNN I edited HW 3 Solutions to include the Muon variants AdaMuon and LiMuon and to display how changing learning rates and batch sizes effect the RMS norms. Si, Chongjie, et al. \"AdaMuon: Adaptive Muon Optimizer.\" arXiv, 18 Aug. 2025, https://doi.org/10.48550/arXiv.2507.11005. Jordan, Keller, et al. \"Muon: An Optimizer for Hidden Layers in Neural Networks.\" Keller Jordan Blog, 8 Dec. 2024, kellerjordan.github.io/posts/muon/. Bernstein, Jeremy, and Laker Newhouse. \"Old Optimizer, New Norm: An Anthology.\" arXiv, 6 Dec. 2024, https://doi.org/10.48550/arXiv.2409.20325. edge_detection_sol-AdaMuon+LR_and_BatchSize_Added.ipynb",
+    "links": [
+      {
+        "label": "https://doi.org/10.48550/arXiv.2507.11005",
+        "url": "https://doi.org/10.48550/arXiv.2507.11005"
+      },
+      {
+        "label": "kellerjordan.github.io/posts/muon/",
+        "url": "http://kellerjordan.github.io/posts/muon/"
+      },
+      {
+        "label": "https://doi.org/10.48550/arXiv.2409.20325",
+        "url": "https://doi.org/10.48550/arXiv.2409.20325"
+      },
+      {
+        "label": "edge_detection_sol-AdaMuon+LR_and_BatchSize_Added.ipynb",
+        "url": "https://static.us.edusercontent.com/files/Y2KUv4fOfq8g4IkYJ55nkO3F"
+      }
+    ]
+  },
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7387144",
+    "title": "Special Participation D: Comparative Study of Muon & \u00b5P (and other optimizers) for GNN Training on Zachary\u2019s Karate Club #385",
+    "raw_text": "Special Participation D: Comparative Study of Muon & \u00b5P (and other optimizers) for GNN Training on Zachary\u2019s Karate Club #385 T Tianhao Qian 2 weeks ago in Curiosity STAR WATCH 74 7 7 4 4 VIEWS In this write-up, I systematically benchmarked several modern optimization approaches for training a Graph Convolutional Network (GCN) on the Zachary\u2019s Karate Club graph dataset, including SGD, \u00b5P, Muon, a Muonvariant, SOAP, and Lion. I evaluated them using training/validation loss, test accuracy, convergence speed, and computational efficiency, and I also implemented an early-stopping setup and described key optimizer mechanics (e.g., Muon\u2019s Newton\u2013Schulz orthogonalization; \u00b5P-style parameter-group learning-rate scaling). My main findings are that Muon can reach the best final accuracy (up to 100%), while \u00b5P offers the best speed\u2013accuracy trade-off (fast convergence with strong accuracy), and SOAP/Lion tend to perform poorly in this small full-graph training regime. The Github repository: hysteri1a/EECS182-Comparative-Study-of-Modern-Optimizers-Muon-P-for-GNN-Training-on-Zachary-s-Karate-Club special_participation_D_HW6.pdf",
+    "links": [
+      {
+        "label": "hysteri1a/EECS182-Comparative-Study-of-Modern-Optimizers-Muon-P-for-GNN-Training-on-Zachary-s-Karate-Club",
+        "url": "https://github.com/hysteri1a/EECS182-Comparative-Study-of-Modern-Optimizers-Muon-P-for-GNN-Training-on-Zachary-s-Karate-Club"
+      },
+      {
+        "label": "special_participation_D_HW6.pdf",
+        "url": "https://static.us.edusercontent.com/files/k8tEqNVKDfguFvOPhyKDZEGx"
+      }
+    ]
+  },
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7389679",
+    "title": "Special Participation D: MuP in Hw7 #395",
+    "raw_text": "Special Participation D: MuP in Hw7 #395 I Ishir Garg 2 weeks ago in Curiosity STAR WATCH 132 1 1 3 3 2 2 VIEWS I created an extension to Q1 of HW7 that tries to reinforce the ideas in MuP in the context of RNNs. There are two main parts of this notebook: 1. Personally, I always found it confusing whether the correct MuP initialization was 1 / n, or 1 / sqrt(n), or something else, so the first part tries to empirically examine the correct initialization scheme and connect this to an eigenvalue analysis for RNNs. 2. The second part empirically shows how per-layer learning rates in an RNN can help for better hyper-parameter transfer on a dataset. I created both a solutions and student notebook, attached below mup_rnn_student.ipynb mup_rnn_solution.ipynb",
+    "links": [
+      {
+        "label": "mup_rnn_student.ipynb",
+        "url": "https://static.us.edusercontent.com/files/aiQ7ZfbXgMhNMmjVMJrYaauQ"
+      },
+      {
+        "label": "mup_rnn_solution.ipynb",
+        "url": "https://static.us.edusercontent.com/files/AfYIRbbphIKlysXHgFcatVH5"
+      }
+    ]
+  },
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7409159",
+    "title": "Special Participation D: HW 4 Lion vs AdamW on CNN transfer learning and Newton-Schulz coefficients #471",
+    "raw_text": "Special Participation D: HW 4 Lion vs AdamW on CNN transfer learning and Newton-Schulz coefficients #471 M Manhar Gupta 2 weeks ago in Curiosity STAR WATCH 94 9 9 4 4 VIEWS For HW4, I designed a problem to implement a reusable train_validation loop, visualise the effect of two commonly used sets of Newton-Schulz coefficients on matrix singular values, implement Lion optimizer from scratch which culminates in a systematic comparison of Lion vs AdamW on transfer learning of ResNet18 on the CIFAR-10 dataset. There is a three-part structure to the problem: Training Infrastructure Implement a reusable train_validation_loop() function for PyTorch Test on SimpleCNN (not to be implemented by students) to validate correctness Newton-Schulz Iterations Implement Newton-Schulz iterations to compute orthogonalized version of the input matrix Visualize how aggressive vs. stable coefficients affect singular value convergence The importance of orthogonalization for gradient flow and why Muon can't optimize a large number of parameters in CNNs (2D-only constraint) Ending analysis questions based on Newton-Schulz coefficients and convergence Lion Optimizer Implementation & Comparison Implement Lion optimizer based on the original paper and test on SimpleCNN Do hyperparameter grid search which tests various combinations of learning rate, batch size and weight decay (overall 27 combinations). Weight decay was added based on the suggestion at #394 Train ResNet18 with best Lion config vs AdamW baseline and evaluating both models on train, validation progression and test set inference set. HW4_NS_CNN_Optimizer_Problem.ipynb HW4_NS_CNN_Optimizer_Solutions.ipynb",
+    "links": [
+      {
+        "label": "HW4_NS_CNN_Optimizer_Problem.ipynb",
+        "url": "https://static.us.edusercontent.com/files/HqoWceEYM9Wz7F8pt4RUPreJ"
+      },
+      {
+        "label": "HW4_NS_CNN_Optimizer_Solutions.ipynb",
+        "url": "https://static.us.edusercontent.com/files/CapSY0bCXHMhNJF5q3Jt3VdD"
+      }
+    ]
+  },
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7410990",
+    "title": "Special participation D : addind manifold MuOn to HW06 #487",
+    "raw_text": "Special participation D : addind manifold MuOn to HW06 #487 F Fantine Mpacko Priso 2 weeks ago in Curiosity STAR WATCH 64 6 6 4 4 VIEWS I implemented Manifold MuOn (Bernstein, 2025) at the end of HW06 to give another version of MuOn to compare. Feel free to experiment ! These are the final figures obtained after completing the code: Fantine_q_coding_muon_solutions.ipynb Fantine_q_coding_muon (1).ipynb",
+    "links": [
+      {
+        "label": "Fantine_q_coding_muon_solutions.ipynb",
+        "url": "https://static.us.edusercontent.com/files/vc6ZlrQyL8Z8A4lxQ5oy0af2"
+      },
+      {
+        "label": "Fantine_q_coding_muon (1).ipynb",
+        "url": "https://static.us.edusercontent.com/files/IjYgNLdp7QpZ1ulBLzN5R6qW"
+      }
+    ]
+  },
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7411740",
+    "title": "Special Participation D: HW7 RNN task using AdamW vs. SOAP #492",
+    "raw_text": "Special Participation D: HW7 RNN task using AdamW vs. SOAP #492 T Tianqu He 2 weeks ago in Curiosity STAR WATCH 78 7 7 8 8 VIEWS I created a student assignment notebook focused on the SOAP (ShampoO with Adam in the Preconditioner's eigenbasis) optimizer, consisting of two main parts: Mathematical Implementation (Gradient Rotation): Designed a coding task where students implement the core SOAP operation: projecting the gradient into the eigenbasis (Gprojected\u200b=QLT\u200b\u22c5G\u22c5QR\u200b). Provided a SimpleSOAP optimizer wrapper that integrates this student-written function to simulate matrix preconditioning. Experimental Analysis (RNN Stress Test): Set up the \"Adding Problem\" (a standard RNN benchmark) to test optimizer stability on long-term dependencies. Constructed a Hyperparameter Sensitivity Sweep comparing AdamW vs. SOAP across logarithmically spaced learning rates. Included visualization code to demonstrate SOAP's superior stability and \"shifted\" optimal learning rate window compared to AdamW. Student notebook: https://colab.research.google.com/drive/15gAh01QQKscfbBbXvnGt7MgYOC3j4lTG#scrollTo=ZCwSKgXWW-nk Solutions: https://colab.research.google.com/drive/1-AdCaTn1n6D5ThprVc7sM0A3b7TIx09n#scrollTo=uNGvVyYhYJzP",
+    "links": [
+      {
+        "label": "https://colab.research.google.com/drive/15gAh01QQKscfbBbXvnGt7MgYOC3j4lTG#scrollTo=ZCwSKgXWW-nk",
+        "url": "https://colab.research.google.com/drive/15gAh01QQKscfbBbXvnGt7MgYOC3j4lTG#scrollTo=ZCwSKgXWW-nk"
+      },
+      {
+        "label": "https://colab.research.google.com/drive/1-AdCaTn1n6D5ThprVc7sM0A3b7TIx09n#scrollTo=uNGvVyYhYJzP",
+        "url": "https://colab.research.google.com/drive/1-AdCaTn1n6D5ThprVc7sM0A3b7TIx09n#scrollTo=uNGvVyYhYJzP"
+      }
+    ]
+  },
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7412717",
+    "title": "Special Participation D: HW6 Exploration of the Polar Express (Muon Variant) & Lion Optimizers #503",
+    "raw_text": "Special Participation D: HW6 Exploration of the Polar Express (Muon Variant) & Lion Optimizers #503 N Nicolas Rault-Wang 2 weeks ago in Curiosity STAR WATCH 82 8 8 2 2 VIEWS I added four additional parts to the Implementing Muon question in homework 6, providing a guided exploration of two recent computationally-efficient optimizer alternatives to Muon and AdamW: Polar Express (Muon Variant) and Lion (EvoLved Sign Momentum) New question summary: (Code) An introduction to Polar Express, a variant of Muon that replaces Newton-Schulz orthogonalization with a schedule of minimax-optimized polynomials. Since compute efficiency is a core feature of this variant, the question challenges you to find an efficient (minimal matmuls) PyTorch implementation for the update \ud835\udc4b \ud835\udc58 + 1 \u2190 \ud835\udefc \ud835\udc58 \ud835\udc4b \ud835\udc58 + \ud835\udefd \ud835\udc58 \ud835\udc4b \ud835\udc58 3 + \ud835\udefe \ud835\udc58 \ud835\udc4b \ud835\udc58 5 X k+1 \u200b \u2190\u03b1 k \u200b X k \u200b +\u03b2 k \u200b X k 3 \u200b +\u03b3 k \u200b X k 5 \u200b (Code) An intro to the Lion optimizer, a memory-efficient, non-adaptive optimizer that relies on the sign function of an interpolation of momentum and gradient tensors to determine the update direction. (Written) Empirical evaluation of Muon+PolarExpress, Muon+Newton-Schulz, Lion, AdamW, and SGD. (Optional) Hyperparameter tuning for Polar Express and Lion to ensure fair comparisons. I've included the blank and solution notebooks for you below. Colab links: blank notebook solution notebook Notebook files: NRW_SP-D_q_coding_muon_BLANK.ipynb NRW_SP-D_q_coding_muon_SOLUTION.ipynb Links for the archive: Personal website: https://nraultwang.github.io/, Github: https://github.com/nraultwang",
+    "links": [
+      {
+        "label": "Polar Express",
+        "url": "https://arxiv.org/abs/2505.16932"
+      },
+      {
+        "label": "Lion",
+        "url": "https://arxiv.org/abs/2302.06675"
+      },
+      {
+        "label": "blank notebook",
+        "url": "https://colab.research.google.com/github/nraultwang/cs182/blob/main/hw06/code/NRW_SP-D_q_coding_muon_BLANK.ipynb"
+      },
+      {
+        "label": "solution notebook",
+        "url": "https://colab.research.google.com/github/nraultwang/cs182/blob/main/hw06/code/NRW_SP-D_q_coding_muon_SOLUTION.ipynb"
+      },
+      {
+        "label": "NRW_SP-D_q_coding_muon_BLANK.ipynb",
+        "url": "https://static.us.edusercontent.com/files/af5PCw5MAtKRTsAzGVaLxGwF"
+      },
+      {
+        "label": "NRW_SP-D_q_coding_muon_SOLUTION.ipynb",
+        "url": "https://static.us.edusercontent.com/files/Ux7IFCbxWaBpSiJL1NhsYKWp"
+      },
+      {
+        "label": "https://nraultwang.github.io/",
+        "url": "https://nraultwang.github.io/"
+      },
+      {
+        "label": "https://github.com/nraultwang",
+        "url": "https://github.com/nraultwang"
+      }
+    ]
+  },
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7416258",
+    "title": "Special participation D : Adding Lion to HW06 #515",
+    "raw_text": "Special participation D : Adding Lion to HW06 #515 F Fantine Mpacko Priso 2 weeks ago in Curiosity STAR WATCH 79 7 7 9 9 VIEWS I implemented Lion on HW06, after adding Manifold MuOn too to have more methods to compare. Questions associated to this new section are: Question 10 : Briefly explain how Lion's update is different from AdamW in terms of: number of state tensors per parameter use (or non-use) of the gradient magnitude. Question 11 : Uncomment the Lion contribution to the optimizer dictionnary. Compare Lion and AdamW: Which optimizer reaches lower training loss after 5 epochs? Which optimizer achieves higher test accuracy? Does Lion seem to converge faster early in training, slower, or about the same? Fantine_q_coding_muon_solutions_ManifoldMuOn+Lion.ipynb The resulting plot is :",
+    "links": [
+      {
+        "label": "Fantine_q_coding_muon_solutions_ManifoldMuOn+Lion.ipynb",
+        "url": "https://static.us.edusercontent.com/files/aaKZytCv8mbmfO8SnDsws0H7"
+      }
+    ]
+  },
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7428884",
+    "title": "Special Participation D: Lion Optimizer on HW 12 #669",
+    "raw_text": "Special Participation D: Lion Optimizer on HW 12 #669 N Nazar Ospanov Last week in Curiosity STAR WATCH 43 4 4 3 3 VIEWS I extended Homework 12 by adding support for the Lion optimizer, a more modern and lightweight alternative to Adam. Since this option asks us to introduce new, up-to-date optimization methods into the assignment, I chose Lion because it reflects current trends in training, focusing on momentum and sign-based updates rather than heavier second-moment tracking. To implement this, I extended the q_vae.ipynb notebook as well as modified the direct cs182hw12 folder. I created a new Lion optimizer class in utils.py. The class handles momentum updates, applies the sign() operation to determine the update direction, and includes weight decay. I followed the standard defaults suggested by the paper: lr = 1e-4, betas = (0.9, 0.99), and weight_decay = 1.0. I then integrated Lion into the training pipeline by modifying build_optimizers in experiment.py so that setting config.use_lion = 1 switches the model to Lion automatically, while all existing behavior stays the same when Lion is not enabled. This works for both the VAE and GAN configurations used in the homework. Overall, this addition makes it easy to compare Adam and Lion in the same codebase and experiment with how a more modern optimizer performs, all while keeping changes minimal and easy to toggle. Here are the zip files of the extended homework and solutions: hw12_lion.zip hw_12_lion_sols.zip",
+    "links": [
+      {
+        "label": "hw12_lion.zip",
+        "url": "https://static.us.edusercontent.com/files/TZX8BfYOSpj7f18DBxcgMZ06"
+      },
+      {
+        "label": "hw_12_lion_sols.zip",
+        "url": "https://static.us.edusercontent.com/files/qmD5g9VAISDY4mDRyYv3DvwF"
+      }
+    ]
+  },
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7428945",
+    "title": "Special Participation D: Learning Rate with Batch Size Scaling on HW 12 #670",
+    "raw_text": "Special Participation D: Learning Rate with Batch Size Scaling on HW 12 #670 N Nazar Ospanov Last week in Curiosity STAR WATCH 60 6 6 0 0 VIEWS I extended Homework 12 by adding learning-rate scaling based on batch size, following the ideas from a recent 2024 paper on how learning rate should change when the batch size changes. This fits the goal of Special Participation Part D, which asks us to bring modern training practices into the assignment in a way that is easy to use and understand. To do this, I updated both the q_vae.ipynb notebook and the code in the cs182hw12 folder. In utils.py, I implemented a small helper function called scale_learning_rate_with_batch_size that adjusts the learning rate depending on the batch size the model is using. It supports the two common rules people use in practice: Linear scaling: lrnew = lrbase \u22c5 \ud835\udc35 new \ud835\udc35 base lrnew=lrbase\u22c5 B base \u200b B new \u200b \u200b Square-root scaling: lrnew = lrbase \u22c5 \ud835\udc35 new \ud835\udc35 base lrnew=lrbase\u22c5 B base \u200b B new \u200b \u200b \u200b Then, in experiment.py, I applied this function so the optimizer automatically updates its learning rate based on the batch size chosen in the config. This lets the training loop behave more sensibly when using bigger or smaller batches, without needing to manually retune anything. Overall, the changes are small and easy to toggle, but they make the VAE training setup feel much more \u201cmodern,\u201d since batch-size\u2013dependent learning-rate scaling is now a standard part of deep-learning practice. Here are the zip files of the extended homework and solutions: hw12_lr_batchsize.zip hw12_lr_batchsize_sols.zip 1 Answer A Anant Sahai STAFF Last week We literally gave you a homework problem on learning-rate scaling with batch size... But it's nice to see that applied to VAEs.",
+    "links": [
+      {
+        "label": "hw12_lr_batchsize.zip",
+        "url": "https://static.us.edusercontent.com/files/DxxpOoVipboaXJbff8WSOqFO"
+      },
+      {
+        "label": "hw12_lr_batchsize_sols.zip",
+        "url": "https://static.us.edusercontent.com/files/h4WyJdan0egFCtiMRrNbStSW"
+      }
+    ]
+  },
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7429801",
+    "title": "Special Participation D: Lion and Muon in Homework 11 #690",
+    "raw_text": "Special Participation D: Lion and Muon in Homework 11 #690 D Diana Kohr Last week in Curiosity STAR WATCH 32 3 3 2 2 VIEWS HW 11 coding problem 4 (Scaling Laws of Batch Size) was focused on the effect of batch size on optimal learning rates across SGD and Adam. I added Lion and Muon to the list of optimizers to investigate. While the deliverables are the same as for SGD and Adam, each of them presents a specific difficulty. Lion isn't implemented in pytorch.optim, so students have to import it separately. Muon only takes 2D parameters, so students have to work around this. The new problems and my notebook with solutions are below (made use of Gemini in Colab). scaling_laws.ipynb",
+    "links": [
+      {
+        "label": "scaling_laws.ipynb",
+        "url": "https://static.us.edusercontent.com/files/f7lsJKNTSlY2gaUQXJmRPLOz"
+      }
+    ]
+  },
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7430849",
+    "title": "Special Participation D: Exploring Different Learning Rates and Batch Sizes on Homework 5 #708",
+    "raw_text": "Special Participation D: Exploring Different Learning Rates and Batch Sizes on Homework 5 #708 J Jiayi Zhang Last week in Curiosity STAR WATCH 43 4 4 3 3 VIEWS In the attached notebook, I adjusted the CIFAR-10 task to make it adapt it to a parameter sweep on different learning rate and different batch sizes. The model is experiencing underfitting with the learning rates I have explored, and the batch sizes have a less effect on the performance under the underfitting than learning rates. I also explore rerunning the experiments with both clean and cheating features on Muon's variant optimizers MuonLion and MuonAdamW. Since these optimizers are not available in Pytorch, I used ChatGPT 5.1 to help me to implement these two Muon variants. Both optimizers have a worse performance than traditional optimizers like SGD and Adam, and showed some interesting behaviors. I added some questions regarding to these optimizers to this task at the end. Google Colab Notebook: https://drive.google.com/file/d/1JhwudZF6UMnLjLDnCRqoS0qZySEdzL2D/view?usp=sharing",
+    "links": [
+      {
+        "label": "https://drive.google.com/file/d/1JhwudZF6UMnLjLDnCRqoS0qZySEdzL2D/view?usp=sharing",
+        "url": "https://drive.google.com/file/d/1JhwudZF6UMnLjLDnCRqoS0qZySEdzL2D/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7430922",
+    "title": "Special Participation D: Experiment and Hyperparameter Sweep on SOAP and Lion Optimizers in HW 6 #709",
+    "raw_text": "Special Participation D: Experiment and Hyperparameter Sweep on SOAP and Lion Optimizers in HW 6 #709 J Jiayi Zhang Last week in Curiosity STAR WATCH 42 4 4 2 2 VIEWS In the attached notebook, I implemented two modern optimizers SOAP and Lion with coding agents and then integrated them with other optimizers used in the training tasks. I made a comparison between the performance of hand-picked learning rates with SOAP and Lion along with the performance of other optimizers presented in the notebook. Specifically, SOAP with a 1e-2 learning rate performs only better than Muon with 1e-2, and Lion has the fourth performance with a learning rate of 1e-3. Below is a graph with all of the optimizers used. In addition, I also did a brief hyperparameter sweeping similar to the sweeps to Muon and AdamW. SOAP ends up having a 50.05% validation accuracy with a learning rate of 0.01, while Lion has the best validation rate of 68.61% at learning rate of 0.0005. It seems that overall, Lion has the best performance under this simple experiment. --- Hyperparameter Sweep Results --- SOAP: (lr=0.01): 50.05% (lr=0.005): 45.14% (lr=0.001): 30.95% (lr=0.0005): 25.58% Best hyperparameters for SOAP: lr=0.01 with validation accuracy 50.05% Lion: (lr=0.01): 10.60% (lr=0.005): 23.50% (lr=0.001): 68.60% (lr=0.0005): 68.61% Best hyperparameters for Lion: lr=0.0005 with validation accuracy 68.61% Google Colab Notebook: https://drive.google.com/file/d/1znNlvhV8TdtGcmJ-2xQt3N3syeuLcW_C/view?usp=sharing",
+    "links": [
+      {
+        "label": "https://drive.google.com/file/d/1znNlvhV8TdtGcmJ-2xQt3N3syeuLcW_C/view?usp=sharing",
+        "url": "https://drive.google.com/file/d/1znNlvhV8TdtGcmJ-2xQt3N3syeuLcW_C/view?usp=sharing"
+      }
+    ]
+  },
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7451372",
+    "title": "Special Participation D: Lion and SOAP in HW3 #859",
+    "raw_text": "Special Participation D: Lion and SOAP in HW3 #859 Justin Yang Last week in Curiosity STAR WATCH 31 3 3 1 1 VIEWS I added subparts introducing and exploring the Lion and SOAP optimizers in HW3 coding. Summary: Students are guided through implementing a simple version of each optimizer and comparing it to the other optimizers previously explored in the homework. In addition, code is given for small hyperparameter sweeps for both Lion and SOAP which students use to answer some written questions. q_mup_coding.ipynb q_mup_coding_solutions.ipynb",
+    "links": [
+      {
+        "label": "q_mup_coding.ipynb",
+        "url": "https://static.us.edusercontent.com/files/ros0kEFlnrwgXhArWY93hm1p"
+      },
+      {
+        "label": "q_mup_coding_solutions.ipynb",
+        "url": "https://static.us.edusercontent.com/files/n5PCMOOkhGh98fAZGW8HVU85"
+      }
+    ]
+  },
+  {
+    "url": "https://edstem.org/us/courses/84647/discussion/7451971",
+    "title": "Special Participation D: Shampoo + Adafactor for HW12 #890",
+    "raw_text": "Special Participation D: Shampoo + Adafactor for HW12 #890 A Abdelaziz Mohamed Last week in Curiosity STAR WATCH 44 4 4 4 4 VIEWS hw12_participationD.pdf",
+    "links": [
+      {
+        "label": "hw12_participationD.pdf",
+        "url": "https://static.us.edusercontent.com/files/5DvumTUjh4YmQYLWzfcZ7DgY"
+      }
+    ]
+  }
+]

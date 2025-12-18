@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-sidebar="open" data-drawer="closed">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Muon / MuP — Special Participation D Directory</title>
+  <meta name="description" content="Searchable directory of EECS182 Special Participation D extra credit submissions." />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#0b0f14" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar__left">
+      <div class="brand">
+        <div class="brand__title">Muon / MuP</div>
+        <div class="brand__subtitle">Searchable extra credit directory</div>
+      </div>
+    </div>
+
+    <div class="topbar__center" aria-label="Search">
+      <div class="searchbar" role="search">
+        <span class="searchbar__icon" aria-hidden="true">⌕</span>
+        <input
+          id="q"
+          class="searchbar__input"
+          type="search"
+          placeholder="Search titles, extracted text, and links…"
+          autocomplete="off"
+          aria-label="Search posts"
+        />
+        <button id="btnClearSearch" class="iconbtn iconbtn--sm" type="button" aria-label="Clear search" title="Clear search" hidden>×</button>
+      </div>
+      <div class="topbar__hint">
+        Ctrl/⌘+K to focus • Esc to clear
+      </div>
+    </div>
+
+    <div class="topbar__right">
+      <button id="btnFilters" class="btn btn--ghost" type="button" aria-label="Show filters" title="Show filters">Filters</button>
+      <button id="btnHelp" class="btn btn--ghost" type="button" aria-label="Help" title="Help">Help</button>
+      <button id="btnTheme" class="btn btn--ghost" type="button" title="Toggle theme" aria-label="Toggle theme">🌗</button>
+      <button id="btnView" class="btn btn--ghost" type="button" title="Toggle grid/list layout" aria-label="Toggle grid/list layout">▦</button>
+      <button id="btnExport" class="btn btn--primary" type="button">Export filtered JSON</button>
+    </div>
+  </header>
+
+  <!-- Backdrop used for mobile filter drawer -->
+  <div id="drawerBackdrop" class="backdrop" hidden></div>
+
+  <main id="main" class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="Filters sidebar">
+      <div class="panel panel--tips">
+        <div class="panel__title">Quick guide</div>
+        <ul class="ul">
+          <li><b>Search</b> (top bar) to find keywords across titles + extracted text + links.</li>
+          <li><b>Filters</b> (left) narrow to Featured / GitHub / Attachments.</li>
+          <li><b>Tags</b> let you slice by topic (click tag again to remove).</li>
+          <li>On each card: <b>↗</b> opens the post, <b>⧉</b> copies link, <b>≡</b> shows extracted text.</li>
+        </ul>
+        <button id="btnHelp2" class="btn btn--ghost btn--block" type="button">Open full guide</button>
+      </div>
+
+      <div class="panel">
+        <div class="panel__title">Filters</div>
+
+        <label class="toggle">
+          <input id="onlyFeatured" type="checkbox" />
+          <span class="toggle__track" aria-hidden="true"><span class="toggle__thumb"></span></span>
+          <span class="toggle__label">Featured only</span>
+        </label>
+
+        <label class="toggle">
+          <input id="hasGithub" type="checkbox" />
+          <span class="toggle__track" aria-hidden="true"><span class="toggle__thumb"></span></span>
+          <span class="toggle__label">Has GitHub link</span>
+        </label>
+
+        <label class="toggle">
+          <input id="hasAttachments" type="checkbox" />
+          <span class="toggle__track" aria-hidden="true"><span class="toggle__thumb"></span></span>
+          <span class="toggle__label">Has attachments/links</span>
+        </label>
+
+        <div class="row">
+          <label class="label" for="sort">Sort</label>
+          <select id="sort" class="select">
+            <option value="featured">Featured score</option>
+            <option value="title_asc">Title (A→Z)</option>
+            <option value="title_desc">Title (Z→A)</option>
+            <option value="links_desc"># Links (high→low)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel__title">Tags</div>
+        <div id="tagBox" class="tagbox" aria-label="Tag filters"></div>
+        <div class="helptext">
+          Tip: tags are inferred automatically. Clicking multiple tags uses <b>AND</b> semantics.
+          You can also click tags <b>inside cards</b> to add/remove filters.
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel__title">Data source</div>
+        <div id="dataStatus" class="status">Loading…</div>
+      </div>
+    </aside>
+
+    <section class="content" aria-label="Posts content">
+      <div class="content__header">
+        <div class="metrics" aria-label="Metrics">
+          <div class="metric">
+            <div class="metric__label">Total posts</div>
+            <div id="mTotal" class="metric__value">—</div>
+          </div>
+          <div class="metric">
+            <div class="metric__label">Shown</div>
+            <div id="mShown" class="metric__value">—</div>
+          </div>
+          <div class="metric">
+            <div class="metric__label">Featured</div>
+            <div id="mFeatured" class="metric__value">—</div>
+          </div>
+        </div>
+
+        <div class="legend" aria-label="Legend">
+          <span class="chip chip--feat">Featured</span>
+          <span class="chip chip--link">Has links</span>
+          <span class="chip chip--gh">Has GitHub</span>
+        </div>
+      </div>
+
+      <div id="activeFilters" class="activefilters" aria-label="Active filters"></div>
+
+      <div id="list" class="list" data-view="grid" aria-live="polite"></div>
+
+      <footer class="footer">
+        <div class="footer__muted">
+          Static directory — drop this folder into eecs182.org as a static directory.
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <button id="btnTop" class="fab" type="button" aria-label="Back to top" title="Back to top">↑</button>
+
+  <!-- HELP MODAL -->
+  <div id="helpModal" class="modal" hidden>
+    <div class="modal__backdrop" data-close="true"></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+      <div class="modal__header">
+        <div>
+          <div class="modal__eyebrow">Guide</div>
+          <div id="helpTitle" class="modal__title">How to use this directory</div>
+        </div>
+        <button class="iconbtn" type="button" data-close="true" aria-label="Close help" title="Close">×</button>
+      </div>
+      <div class="modal__body">
+        <div class="helpgrid">
+          <div class="helpCard">
+            <div class="helpCard__title">Quick start</div>
+            <ol class="ol">
+              <li>Put <code>special_participation_d_raw.json</code> next to these files.</li>
+              <li>Serve the folder (recommended) or open <code>index.html</code>.</li>
+              <li>Use the top search bar + filters to browse.</li>
+              <li>Export filtered JSON to share a subset.</li>
+            </ol>
+          </div>
+
+          <div class="helpCard">
+            <div class="helpCard__title">Where things are</div>
+            <ul class="ul">
+              <li><b>Search</b>: top bar (always visible).</li>
+              <li><b>Filters</b>: left sidebar (or “Filters” button on mobile).</li>
+              <li><b>Tags</b>: left sidebar (topics inferred from text/links).</li>
+              <li><b>Export</b>: top-right button (“Export filtered JSON”).</li>
+            </ul>
+          </div>
+
+          <div class="helpCard">
+            <div class="helpCard__title">How to read a card</div>
+            <ul class="ul">
+              <li><b>↗</b> opens the original Ed post.</li>
+              <li><b>⧉</b> copies the Ed link (shareable).</li>
+              <li><b>≡</b> opens the extracted text in a clean reader modal.</li>
+              <li>Link pills show <b>type</b> + <b>domain</b> (GitHub, PDF, arXiv, etc.).</li>
+              <li>Click tags on a card to add/remove filters instantly.</li>
+            </ul>
+          </div>
+
+          <div class="helpCard">
+            <div class="helpCard__title">Shortcuts</div>
+            <ul class="ul">
+              <li><code>Ctrl</code>/<code>⌘</code> + <code>K</code>: focus search</li>
+              <li><code>Esc</code>: clear search (when search focused), or close modals/drawer</li>
+            </ul>
+            <div class="helptext">
+              Tip: if you’re presenting, use <b>List view</b> (▦) for easier scrolling.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXTRACTED TEXT MODAL -->
+  <div id="textModal" class="modal" hidden>
+    <div class="modal__backdrop" data-close="true"></div>
+    <div class="modal__panel modal__panel--reader" role="dialog" aria-modal="true" aria-labelledby="textTitle">
+      <div class="modal__header">
+        <div class="modal__headerLeft">
+          <div class="modal__eyebrow">Extracted text</div>
+          <div id="textTitle" class="modal__title">—</div>
+        </div>
+        <div class="modal__headerRight">
+          <a id="textOpen" class="btn btn--ghost" target="_blank" rel="noopener">Open on Ed ↗</a>
+          <button class="iconbtn" type="button" data-close="true" aria-label="Close text" title="Close">×</button>
+        </div>
+      </div>
+      <div class="modal__body">
+        <pre id="textBody" class="pre pre--modal"></pre>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
